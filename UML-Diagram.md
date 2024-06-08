@@ -1,0 +1,1 @@
+<img width="501" alt="image" src="https://github.com/ArjunR27/Songsmith/assets/113921297/04367b0f-a5db-4c58-a428-fb4c66f48870">
